@@ -1,0 +1,6 @@
+packages:
+  - "services/*"
+  - "bff"
+  - "packages/*"
+allowBuilds:
+  esbuild: true
