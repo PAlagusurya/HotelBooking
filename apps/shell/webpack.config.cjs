@@ -17,7 +17,10 @@ module.exports = {
     new HtmlWebpackPlugin({ title: 'staylite shell', templateContent: '<div id="root"></div>' }),
     new ModuleFederationPlugin({
       name: 'shell',
-      remotes: { hotel_search: 'hotel_search@http://localhost:3001/remoteEntry.js' },
+      remotes: {
+        hotel_search: 'hotel_search@http://localhost:3001/remoteEntry.js',
+        booking: 'booking@http://localhost:3002/remoteEntry.js',
+      },
       shared: {
         react: { singleton: true, requiredVersion: '^19.0.0' },
         'react-dom': { singleton: true, requiredVersion: '^19.0.0' },
